@@ -1,0 +1,16 @@
+packages:
+  atelier-prelude
+  atelier-core
+  atelier-db
+  tricorder
+
+tests: True
+
+package atelier-core
+  optimization: False
+package atelier-db
+  optimization: False
+
+constraints:
+  -- See https://github.com/circuithub/rel8/issues/402
+  semialign < 1.4
